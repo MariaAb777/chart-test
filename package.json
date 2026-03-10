@@ -1,0 +1,23 @@
+{
+  "name": "test-task1",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@lk77/vue3-color": "^3.0.6",
+    "chart.js": "^4.4.6",
+    "vue": "^3.4.21",
+    "vue-chartjs": "^5.3.0",
+    "vue-color": "^2.8.1",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0"
+  }
+}
